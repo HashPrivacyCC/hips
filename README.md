@@ -1,0 +1,69 @@
+# Murk Privacy Improvement Proposals (MIPs)
+
+Design proposals for Murk Privacy, the privacy Layer 0: its own network with its own validators, where accounts, payments, swaps, assets and apps are private by default, connected to Ethereum, Base, Robinhood Chain and Monero.
+
+> **STATUS: pre-launch, spec stage.** Every MIP here is a proposal. Nothing described is deployed or audited. A Draft MIP is not a decision. The [protocol spec](https://github.com/MurkPrivacy/protocol-spec) describes the current design, and MIPs are how changes to it are proposed, argued and recorded.
+
+## What a MIP is
+
+A MIP is a short design document that describes one change, explains why, and records the objections. It is modelled on Ethereum Improvement Proposals and Bitcoin Improvement Proposals. Anyone can write one. The full rules are in [MIP-1](mips/mip-0001.md).
+
+## Status lifecycle
+
+| Status | Meaning |
+| --- | --- |
+| Idea | Discussed informally in an issue. |
+| Draft | A pull request is open and the author is working on the text. |
+| Review | The author asks for wider review. |
+| Last Call | A final review window of at least fourteen days. |
+| Final | Accepted. Only corrections and clarifications from here. |
+| Withdrawn | The author has withdrawn the proposal. |
+| Stagnant | No activity for six months. Can be revived. |
+
+## Categories
+
+| Category | Scope |
+| --- | --- |
+| Core | Consensus, validators, staking, accounts, proofs, privacy mechanisms |
+| Networking | Peer to peer communication and data propagation |
+| Interface | APIs, SDKs, wallet behaviour, app and token standards |
+| Connection | Links to Ethereum, Base, Robinhood Chain and Monero |
+| Meta | The MIP process itself |
+| Informational | Background and guidelines with no required adoption |
+
+## Index
+
+| MIP | Title | Category | Status |
+| --- | --- | --- | --- |
+| [1](mips/mip-0001.md) | MIP Purpose and Process | Meta | Final |
+| [2](mips/mip-0002.md) | Scoped view keys | Core | Draft |
+| [3](mips/mip-0003.md) | Monero swap timelock parameters | Connection | Draft |
+
+## How to submit
+
+1. Open an issue with the "MIP idea" template and discuss the idea in public.
+2. Copy [mip-template.md](mip-template.md) and fill it in. Keep to plain language and mark undecided points as "to be specified".
+3. Run `scripts/check-frontmatter.sh`.
+4. Open a pull request with one MIP. An editor assigns the number.
+5. Respond to feedback in the open. The MIP moves through Review and Last Call to Final.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the style guide.
+
+## Related repositories
+
+- [protocol-spec](https://github.com/MurkPrivacy/protocol-spec): the written design of Murk Privacy.
+- [xmr-swap-model](https://github.com/MurkPrivacy/xmr-swap-model): a research model of the Monero swap, used by MIP-3.
+
+## Security
+
+Security reports go through [SECURITY.md](SECURITY.md). Participation is governed by the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+## Links
+
+- Website: https://murkprivacy.xyz
+- X: https://x.com/MurkPrivacy
+- GitHub: https://github.com/MurkPrivacy
+
+## License
+
+Proposal text is released under [CC0 1.0](LICENSE). The Murk Privacy name and logo are covered separately in the brand kit.
