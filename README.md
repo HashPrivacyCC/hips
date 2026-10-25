@@ -38,6 +38,7 @@ A MIP is a short design document that describes one change, explains why, and re
 | [1](mips/mip-0001.md) | MIP Purpose and Process | Meta | Final |
 | [2](mips/mip-0002.md) | Scoped view keys | Core | Draft |
 | [3](mips/mip-0003.md) | Monero swap timelock parameters | Connection | Draft |
+| [4](mips/mip-0004.md) | Shielded fee payment | Core | Draft |
 
 ## How to submit
 
@@ -53,6 +54,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the style guide.
 
 - [protocol-spec](https://github.com/MurkPrivacy/protocol-spec): the written design of Murk Privacy.
 - [xmr-swap-model](https://github.com/MurkPrivacy/xmr-swap-model): a research model of the Monero swap, used by MIP-3.
+- [protocol-spec research notes](https://github.com/MurkPrivacy/protocol-spec/tree/main/research): background for several MIPs, such as MIP-4.
 
 ## Security
 
