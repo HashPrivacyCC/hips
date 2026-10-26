@@ -39,6 +39,7 @@ A MIP is a short design document that describes one change, explains why, and re
 | [2](mips/mip-0002.md) | Scoped view keys | Core | Draft |
 | [3](mips/mip-0003.md) | Monero swap timelock parameters | Connection | Draft |
 | [4](mips/mip-0004.md) | Shielded fee payment | Core | Draft |
+| [5](mips/mip-0005.md) | Direct swap corridors for ETH and Monero | Connection | Draft |
 
 ## How to submit
 
