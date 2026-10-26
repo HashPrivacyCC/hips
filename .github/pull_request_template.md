@@ -8,6 +8,7 @@ A new MIP, an edit to an existing MIP, or a repository change.
 
 - [ ] One MIP per pull request.
 - [ ] Front matter is complete and `scripts/check-frontmatter.sh` passes.
+- [ ] `scripts/check-index.sh` passes and the README index row matches the front matter.
 - [ ] Status is honest: nothing is described as audited or deployed unless it is.
 - [ ] No invented numbers. Examples are labelled as examples.
 - [ ] No em dashes.
