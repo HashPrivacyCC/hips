@@ -8,6 +8,20 @@ Design proposals for Murk Privacy, the privacy Layer 0: its own network with its
 
 A MIP is a short design document that describes one change, explains why, and records the objections. It is modelled on Ethereum Improvement Proposals and Bitcoin Improvement Proposals. Anyone can write one. The full rules are in [MIP-1](mips/mip-0001.md).
 
+## Front matter
+
+Every MIP starts with this front matter. `scripts/check-frontmatter.sh` enforces it.
+
+| Field | Required | Value |
+| --- | --- | --- |
+| `mip` | Yes | The MIP number. Must match the file name, so `mip: 2` lives in `mips/mip-0002.md`. |
+| `title` | Yes | A short plain title. |
+| `author` | Yes | Who wrote it. |
+| `status` | Yes | One of the statuses below. |
+| `category` | Yes | One of the categories below. |
+| `created` | Yes | Date in `YYYY-MM-DD` format. |
+| `requires` | No | Comma separated MIP numbers this one depends on, for example `1, 2`. Each must exist. |
+
 ## Status lifecycle
 
 | Status | Meaning |
