@@ -54,6 +54,7 @@ Every MIP starts with this front matter. `scripts/check-frontmatter.sh` enforces
 | [3](mips/mip-0003.md) | Monero swap timelock parameters | Connection | Draft |
 | [4](mips/mip-0004.md) | Shielded fee payment | Core | Draft |
 | [5](mips/mip-0005.md) | Direct swap corridors for ETH and Monero | Connection | Draft |
+| [6](mips/mip-0006.md) | Optional association sets for shielded withdrawals | Core | Draft |
 
 ## How to submit
 
