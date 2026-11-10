@@ -70,6 +70,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the style guide.
 
 - [protocol-spec](https://github.com/MurkPrivacy/protocol-spec): the written design of Murk Privacy.
 - [xmr-swap-model](https://github.com/MurkPrivacy/xmr-swap-model): a research model of the Monero swap, used by MIP-3.
+- [shielded-pool-model](https://github.com/MurkPrivacy/shielded-pool-model): a research model of the shielded pool, used by MIP-6.
 - [protocol-spec research notes](https://github.com/MurkPrivacy/protocol-spec/tree/main/research): background for several MIPs, such as MIP-4.
 
 ## Security
