@@ -39,6 +39,7 @@ Thanks for reading the proposals closely. Murk Privacy is at the spec stage, so 
 - **No invented numbers.** No throughput, fee, price, user or date figures unless they come from a cited, reproducible source. Use symbols such as T0 and T1 for timing parameters. Worked examples must be labelled as examples.
 - **Unspecified means unspecified.** If something is undecided, write "to be specified" and list it under Open questions.
 - **Consistent names.** Use the terms in the [protocol spec glossary](https://github.com/MurkPrivacy/protocol-spec/blob/main/docs/glossary.md). The project name is written "Murk Privacy".
+- **One idea per MIP.** If a proposal has two parts that could be accepted separately, split it into two MIPs and link them with `requires`.
 - **Punctuation.** Use commas, colons and periods. Do not use em dashes.
 - **Keywords.** Where normative language is needed, use MUST, SHOULD and MAY in capitals with their usual meaning.
 
