@@ -17,6 +17,10 @@ What does not work today, and for whom?
 
 How might it be solved? Rough is fine. Mark what is undecided.
 
+## Open questions
+
+What you are unsure about, so reviewers know where to push.
+
 ## Category
 
 Core, Networking, Interface, Connection, Meta or Informational.
