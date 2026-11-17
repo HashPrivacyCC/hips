@@ -60,6 +60,18 @@ Every MIP starts with this front matter. `scripts/check-frontmatter.sh` enforces
 | [5](mips/mip-0005.md) | Direct swap corridors for ETH and Monero | Connection | Draft |
 | [6](mips/mip-0006.md) | Optional association sets for shielded withdrawals | Core | Draft |
 
+## Checks
+
+Run all five before opening a pull request. CI runs the same scripts.
+
+| Script | What it checks |
+| --- | --- |
+| `scripts/check-frontmatter.sh` | Required fields, allowed values, number matches file name |
+| `scripts/check-sections.sh` | Required sections are present and in order |
+| `scripts/check-index.sh` | The index above lists every MIP once, matching its front matter |
+| `scripts/check-links.sh` | Relative links resolve |
+| `scripts/check-dashes.sh` | No em dashes in Markdown, YAML or shell files |
+
 ## How to submit
 
 1. Open an issue with the "MIP idea" template and discuss the idea in public.
