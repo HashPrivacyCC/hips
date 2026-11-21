@@ -60,6 +60,10 @@ Every MIP starts with this front matter. `scripts/check-frontmatter.sh` enforces
 | [5](mips/mip-0005.md) | Direct swap corridors for ETH and Monero | Connection | Draft |
 | [6](mips/mip-0006.md) | Optional association sets for shielded withdrawals | Core | Draft |
 
+## Where to discuss
+
+Float an idea in an idea issue first. Once a pull request exists, keep the discussion in that pull request so the history stays in one place. Security problems go through [SECURITY.md](SECURITY.md), never a public thread.
+
 ## Checks
 
 Run all five before opening a pull request. CI runs the same scripts.
