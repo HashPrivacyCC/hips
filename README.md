@@ -1,12 +1,12 @@
-# Murk Privacy Improvement Proposals (MIPs)
+# Murk Improvement Proposals (MIPs)
 
-Design proposals for Murk Privacy, the privacy Layer 0: its own network with its own validators, where accounts, payments, swaps, assets and apps are private by default, connected to Ethereum, Base, Robinhood Chain and Monero.
+Design proposals for Murk Privacy, the privacy layer of Elysium, the Kinetiq L2 for the Hyperliquid ecosystem: a protocol where accounts, payments, swaps, assets and apps are private by default, connected to HyperEVM, Hyperliquid and Monero.
 
 > **STATUS: pre-launch, spec stage.** Every MIP here is a proposal. Nothing described is deployed or audited. A Draft MIP is not a decision. The [protocol spec](https://github.com/MurkPrivacy/protocol-spec) describes the current design, and MIPs are how changes to it are proposed, argued and recorded.
 
 ## What a MIP is
 
-A MIP is a short design document that describes one change, explains why, and records the objections. It is modelled on Ethereum Improvement Proposals and Bitcoin Improvement Proposals. Anyone can write one. The full rules are in [MIP-1](mips/mip-0001.md).
+A MIP, short for Murk Improvement Proposal, is a short design document that describes one change, explains why, and records the objections. It is modelled on Ethereum Improvement Proposals and Bitcoin Improvement Proposals. Anyone can write one. The full rules are in [MIP-1](mips/mip-0001.md).
 
 ## Numbering
 
@@ -42,10 +42,10 @@ Every MIP starts with this front matter. `scripts/check-frontmatter.sh` enforces
 
 | Category | Scope |
 | --- | --- |
-| Core | Consensus, validators, staking, accounts, proofs, privacy mechanisms |
+| Core | Settlement, contracts, bonds, accounts, proofs, privacy mechanisms |
 | Networking | Peer to peer communication and data propagation |
 | Interface | APIs, SDKs, wallet behaviour, app and token standards |
-| Connection | Links to Ethereum, Base, Robinhood Chain and Monero |
+| Connection | Links to HyperEVM, Hyperliquid and Monero |
 | Meta | The MIP process itself |
 | Informational | Background and guidelines with no required adoption |
 
@@ -57,7 +57,7 @@ Every MIP starts with this front matter. `scripts/check-frontmatter.sh` enforces
 | [2](mips/mip-0002.md) | Scoped view keys | Core | Draft |
 | [3](mips/mip-0003.md) | Monero swap timelock parameters | Connection | Draft |
 | [4](mips/mip-0004.md) | Shielded fee payment | Core | Draft |
-| [5](mips/mip-0005.md) | Direct swap corridors for ETH and Monero | Connection | Draft |
+| [5](mips/mip-0005.md) | Direct swap corridors for HYPE and Monero | Connection | Draft |
 | [6](mips/mip-0006.md) | Optional association sets for shielded withdrawals | Core | Draft |
 
 ## Where to discuss
