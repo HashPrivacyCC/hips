@@ -100,7 +100,7 @@ Security reports go through [SECURITY.md](SECURITY.md). Participation is governe
 ## Links
 
 - Website: https://murkprivacy.xyz
-- X: https://x.com/MurkPrivacy
+- X: https://x.com/MurkPrivacyHL
 - GitHub: https://github.com/MurkPrivacy
 
 ## License
